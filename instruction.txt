@@ -1,6 +1,6 @@
 
 1. Подключение к роботу через команду ssh rosbot@192.168.1.111
-Пароль: Qwerty
+Пароль: ****
 
 Везде ~/catkin_ws$ source devel/setup.bash
 
